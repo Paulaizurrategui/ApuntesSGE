@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="Tema4">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 2732340270 - Field 3871544787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>campo1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Pruebas - Field campo1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1117988268 - Field 1509010202 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Código vendendor</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Transaccines de Ventas - Field Código vendendor - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1117988268 - Field 2272012708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Importe</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Transaccines de Ventas - Field Importe - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1117988268 - Field 73136191 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Num. Item</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Transaccines de Ventas - Field Num. Item - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1117988268 - Field 1432565813 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Num. Línea</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Transaccines de Ventas - Field Num. Línea - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1117988268 - Field 2883740582 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tipo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Transaccines de Ventas - Field Tipo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 1475260075 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Descripcion</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Descripcion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 1231170065 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fecha de fabricacion</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Fecha de fabricacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 2097241811 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>IVA incluido  </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field IVA incluido   - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 1584835836 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Modelo</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Modelo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 815060024 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Nº Serie</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Nº Serie - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 2167915222 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Precio</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Precio - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 3945078529 - Field 3152639111 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Transmision</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Vehiculo - Field Transmision - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Property 2019332006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inicio, Acciones, Informes, Paula</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Property PromotedActionCategories</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Control 3871544787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My field 1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi campo 1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Control campo1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Action 2278253366 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My action 3</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi Acción 3"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Action Accion3 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Action 1640556749 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My action 2</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi Acción 2"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Action Accion2 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Action 1002860132 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My action 1</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi Acción 1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Action Accion1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 108276313 - Action 2109344343 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>My action 4</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Mi Acción 4"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Ficha pruebas - Action Accion4 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 1908249006 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Detalles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control Detalles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 3439862100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Este es el método de coste que tiene el producto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control Método de costes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 2615446671 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce una descripción detallada del producto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control Descripción - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 3635551666 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Permite mostrar u ocultar el grupo Detalles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control MostrarDetalles - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Control 3635551666 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Mostrar detalles</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Control MostrarDetalles - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Action 3456476626 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lista inventario</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Action InventotyList - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2543537032 - Action 430373890 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Análisis producto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha de producto - Action ItemTurnover - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 620533821 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <note from="Developer" annotates="general" priority="2">ESP="General"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha proveedor - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 620533821 - Control 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi ficha proveedor - Control Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3823701739 - Control 2615446671 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Introduce una descripción detallada del producto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi lista de productos - Control Descripción - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3823701739 - Control 3439862100 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Este es el método de coste que tiene el producto</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi lista de productos - Control Método de costes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3957576425 - Property 2019332006" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inicio, Acciones, Informes, Juan</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mi Pedido Venta - Property PromotedActionCategories</note>
+        </trans-unit>
+        <trans-unit id="Page 3019585973 - Control 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <note from="Developer" annotates="general" priority="2">ESP="Nombre"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Mis proveedores - Control Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 281272631 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Vehiculos</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Vehiculo List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2996043658 - Field 1357797803 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3399585325">
+          <source>Total Ventas</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Mis Compradores/Vendedores  - Field Total Ventas - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
